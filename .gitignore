@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+backend/app.db
+backend/app.db-shm
+backend/app.db-wal
+
+*.log
+.DS_Store
